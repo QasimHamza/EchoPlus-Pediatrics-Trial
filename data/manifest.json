@@ -1,0 +1,344 @@
+{
+  "generatedAt": "2026-12-25T07:59:42Z",
+  "version": "v1.0.0",
+  "banks": [
+    {
+      "id": "6th-stage-exam-1",
+      "subject": "pediatrics",
+      "subtopic": "6th Stage Exam 1",
+      "title": "6th Stage Exam 1",
+      "description": "43 verified, course-relevant Paediatrics MCQs from 6th Stage Exam 1 with corrected answer keys, explanations, and course tags.",
+      "tags": [
+        "6th Stage Exam 1",
+        "Paediatrics",
+        "Past Paper"
+      ],
+      "version": "1.0.0",
+      "updatedAt": "2026-12-25T10:07:00Z",
+      "questionCount": 43,
+      "path": "./data/Pediatric/6th-stage-exam-1.json"
+    },
+    {
+      "id": "ancient-collection-pre-2020",
+      "subject": "pediatrics",
+      "subtopic": "Ancient Collection (Pre-2020)",
+      "title": "Ancient Collection (Pre-2020)",
+      "description": "145 course-relevant Paediatrics MCQs from the Ancient Collection (Pre-2020) with verified answer keys, explanations, and course tags. Automatically chunked in navigator as 1–50, 51–100, and 101–145.",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Paediatrics",
+        "Past Paper"
+      ],
+      "version": "1.0.0",
+      "updatedAt": "2026-12-25T10:13:00Z",
+      "questionCount": 145,
+      "path": "./data/Pediatric/ancient-collection-pre-2020.json"
+    },
+    {
+      "id": "bucom-23-24",
+      "subject": "pediatrics",
+      "subtopic": "BUCOM 23 & 24 (2019–2021)",
+      "title": "BUCOM 23 & 24 (2019–2021)",
+      "description": "35 course-relevant Paediatrics MCQs from BUCOM 23 & 24 (2019–2021) with verified answer keys, explanations, and course tags.",
+      "tags": [
+        "BUCOM 23 & 24 (2019–2021)",
+        "Paediatrics",
+        "Past Paper"
+      ],
+      "version": "1.0.0",
+      "updatedAt": "2026-12-25T09:58:00Z",
+      "questionCount": 35,
+      "path": "./data/Pediatric/bucom-23-24.json"
+    },
+    {
+      "id": "bucom-25-26",
+      "subject": "pediatrics",
+      "subtopic": "BUCOM 25 & 26 (2021–2023)",
+      "title": "BUCOM 25 & 26 (2021–2023)",
+      "description": "21 deduplicated, course-relevant Paediatrics MCQs from BUCOM 25 & 26 (2021–2023) with verified answer keys, explanations, and course tags.",
+      "tags": [
+        "BUCOM 25 & 26 (2021–2023)",
+        "Paediatrics",
+        "Past Paper"
+      ],
+      "version": "1.0.0",
+      "updatedAt": "2026-12-25T10:00:00Z",
+      "questionCount": 21,
+      "path": "./data/Pediatric/bucom-25-26.json"
+    },
+    {
+      "id": "bucom-27-2023",
+      "subject": "pediatrics",
+      "subtopic": "Bucom 27 2023",
+      "title": "Bucom 27 2023",
+      "description": "49 completed and deduplicated Paediatrics MCQs from Bucom 27 2023 with verified answer keys, explanations, and course tags.",
+      "tags": [
+        "Bucom 27 2023",
+        "Paediatrics",
+        "Past Paper"
+      ],
+      "version": "1.0.0",
+      "updatedAt": "2026-12-25T09:57:00Z",
+      "questionCount": 49,
+      "path": "./data/Pediatric/bucom-27-2023.json"
+    },
+    {
+      "id": "bucom-29-2026-paediatrics",
+      "subject": "pediatrics",
+      "subtopic": "BUCOM 29 (2026) Final Exam",
+      "title": "BUCOM 29 (2026) — Paediatrics Final Exam",
+      "description": "50 completed and deduplicated Paediatrics MCQs from BUCOM 29 (2026) with verified answer keys, explanations, and course tags.",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Paediatrics",
+        "Past Paper"
+      ],
+      "version": "1.0.0",
+      "updatedAt": "2026-12-25T09:48:00Z",
+      "questionCount": 50,
+      "path": "./data/Pediatric/bucom-29-2026-paediatrics.json"
+    },
+    {
+      "id": "wizari-2022-2024",
+      "subject": "pediatrics",
+      "subtopic": "Wizari 2022–2023 & 2024 (First Round)",
+      "title": "Wizari 2022–2024 — Paediatrics",
+      "description": "65 Paediatrics MCQs from Wizari 2022–2023 (Q1–Q17) and Wizari 2024 First Round (Q18–Q65) with verified answer keys, explanations, and course tags.",
+      "tags": [
+        "Wizari",
+        "Wizari 2022-2023",
+        "Wizari 2024",
+        "Paediatrics",
+        "Past Paper"
+      ],
+      "version": "1.0.0",
+      "updatedAt": "2026-12-25T10:51:00Z",
+      "questionCount": 65,
+      "path": "./data/Pediatric/wizari-2022-2024.json"
+    },
+    {
+      "id": "wizari-2025",
+      "subject": "pediatrics",
+      "subtopic": "Wizari 2025 (First & Second Rounds)",
+      "title": "Wizari 2025 — Paediatrics (First & Second Rounds)",
+      "description": "96 course-relevant Paediatrics MCQs combined from Wizari 2025 First Round (Q1–Q47) and Wizari 2025 Second Round (Q48–Q96) with verified answer keys, explanations, and course tags.",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Paediatrics",
+        "Past Paper"
+      ],
+      "version": "1.0.0",
+      "updatedAt": "2026-12-25T10:54:00Z",
+      "questionCount": 96,
+      "path": "./data/Pediatric/wizari-2025.json"
+    },
+    {
+      "id": "wizari-2026-first-round",
+      "subject": "pediatrics",
+      "subtopic": "Wizari 2026 First Round",
+      "title": "Wizari 2026 First Round — Paediatrics",
+      "description": "46 course-relevant Paediatrics MCQs from Wizari 2026 First Round with verified answer keys, explanations, and course tags.",
+      "tags": [
+        "Wizari",
+        "Wizari 2026",
+        "Paediatrics",
+        "Past Paper"
+      ],
+      "version": "1.0.0",
+      "updatedAt": "2026-12-25T10:57:00Z",
+      "questionCount": 46,
+      "path": "./data/Pediatric/wizari-2026-first-round.json"
+    },
+    {
+      "id": "gyn-pcos-aub",
+      "subject": "gynecology",
+      "subtopic": "Reproductive Endocrinology",
+      "title": "PCOS, Amenorrhea & AUB",
+      "description": "Rotterdam criteria, primary/secondary amenorrhea workup, and PALM-COEIN.",
+      "tags": [
+        "PCOS",
+        "AUB"
+      ],
+      "version": "1.1.5",
+      "updatedAt": "2026-12-19T09:00:00Z",
+      "questionCount": 1,
+      "path": "./data/gynecology/pcos-aub.json"
+    },
+    {
+      "id": "im-cardiology-acs",
+      "subject": "internal-medicine",
+      "subtopic": "Cardiology",
+      "title": "ACS, Heart Failure & ECG MCQs",
+      "description": "STEMI/NSTEMI management, heart failure pharmacology, and arrhythmias.",
+      "tags": [
+        "ECG",
+        "High-Yield",
+        "Cardiology"
+      ],
+      "version": "1.1.9",
+      "updatedAt": "2026-12-20T15:30:00Z",
+      "questionCount": 2,
+      "path": "./data/internal-medicine/acs-hf.json"
+    },
+    {
+      "id": "oph-red-eye",
+      "subject": "ophthalmology",
+      "subtopic": "Red Eye & Cornea",
+      "title": "Differential of Acute Red Eye",
+      "description": "Acute angle-closure glaucoma, anterior uveitis, keratitis, and conjunctivitis.",
+      "tags": [
+        "Red Eye",
+        "Emergencies"
+      ],
+      "version": "1.1.3",
+      "updatedAt": "2026-12-16T11:00:00Z",
+      "questionCount": 1,
+      "path": "./data/ophthalmology/red-eye.json"
+    },
+    {
+      "id": "ortho-upper-limb",
+      "subject": "orthopedics",
+      "subtopic": "Fractures & Trauma",
+      "title": "Upper Limb & Nerve Injuries",
+      "description": "Humeral shaft fractures, supracondylar fractures, Colles/Smith, and scaphoid.",
+      "tags": [
+        "Trauma",
+        "Nerves"
+      ],
+      "version": "1.1.8",
+      "updatedAt": "2026-12-18T12:00:00Z",
+      "questionCount": 1,
+      "path": "./data/orthopedics/upper-limb.json"
+    },
+    {
+      "id": "rad-cxr-essentials",
+      "subject": "radiology",
+      "subtopic": "Chest Radiology",
+      "title": "Chest X-Ray Spotters",
+      "description": "Pneumothorax, pleural effusion, silhouette sign, and mediastinal widening.",
+      "tags": [
+        "CXR",
+        "Imaging"
+      ],
+      "version": "1.1.4",
+      "updatedAt": "2026-12-17T14:00:00Z",
+      "questionCount": 1,
+      "path": "./data/radiology/cxr-essentials.json"
+    }
+  ],
+  "updates": [
+    {
+      "id": "upd-wizari-2026-first-round-1.0.0-46",
+      "type": "ADDED",
+      "title": "Pediatrics: Wizari 2026 First Round — Paediatrics (46 Qs)",
+      "date": "2026-12-25",
+      "version": "v1.0.0",
+      "bankId": "wizari-2026-first-round"
+    },
+    {
+      "id": "upd-wizari-2025-1.0.0-96",
+      "type": "ADDED",
+      "title": "Pediatrics: Wizari 2025 — Paediatrics (First & Second Rounds) (96 Qs)",
+      "date": "2026-12-25",
+      "version": "v1.0.0",
+      "bankId": "wizari-2025"
+    },
+    {
+      "id": "upd-wizari-2022-2024-1.0.0-65",
+      "type": "ADDED",
+      "title": "Pediatrics: Wizari 2022–2024 — Paediatrics (65 Qs)",
+      "date": "2026-12-25",
+      "version": "v1.0.0",
+      "bankId": "wizari-2022-2024"
+    },
+    {
+      "id": "upd-ancient-collection-pre-2020-1.0.0-145",
+      "type": "ADDED",
+      "title": "Pediatrics: Ancient Collection (Pre-2020) (145 Qs)",
+      "date": "2026-12-25",
+      "version": "v1.0.0",
+      "bankId": "ancient-collection-pre-2020"
+    },
+    {
+      "id": "upd-6th-stage-exam-1-1.0.0-43",
+      "type": "ADDED",
+      "title": "Pediatrics: 6th Stage Exam 1 (43 Qs)",
+      "date": "2026-12-25",
+      "version": "v1.0.0",
+      "bankId": "6th-stage-exam-1"
+    },
+    {
+      "id": "upd-bucom-25-26-1.0.0-21",
+      "type": "ADDED",
+      "title": "Pediatrics: BUCOM 25 & 26 (2021–2023) (21 Qs)",
+      "date": "2026-12-25",
+      "version": "v1.0.0",
+      "bankId": "bucom-25-26"
+    },
+    {
+      "id": "upd-bucom-23-24-1.0.0-35",
+      "type": "ADDED",
+      "title": "Pediatrics: BUCOM 23 & 24 (2019–2021) (35 Qs)",
+      "date": "2026-12-25",
+      "version": "v1.0.0",
+      "bankId": "bucom-23-24"
+    },
+    {
+      "id": "upd-bucom-27-2023-1.0.0-49",
+      "type": "ADDED",
+      "title": "Pediatrics: Bucom 27 2023 (49 Qs)",
+      "date": "2026-12-25",
+      "version": "v1.0.0",
+      "bankId": "bucom-27-2023"
+    },
+    {
+      "id": "upd-bucom-29-2026-paediatrics-1.0.0-50",
+      "type": "ADDED",
+      "title": "Pediatrics: BUCOM 29 (2026) — Paediatrics Final Exam (50 Qs)",
+      "date": "2026-12-25",
+      "version": "v1.0.0",
+      "bankId": "bucom-29-2026-paediatrics"
+    },
+    {
+      "id": "upd-im-cardiology-acs-1.1.9-2",
+      "type": "REVISED",
+      "title": "Internal Medicine: ACS, Heart Failure & ECG MCQs (2 Qs)",
+      "date": "2026-12-20",
+      "version": "v1.1.9",
+      "bankId": "im-cardiology-acs"
+    },
+    {
+      "id": "upd-gyn-pcos-aub-1.1.5-1",
+      "type": "REVISED",
+      "title": "Gynecology: PCOS, Amenorrhea & AUB (1 Qs)",
+      "date": "2026-12-19",
+      "version": "v1.1.5",
+      "bankId": "gyn-pcos-aub"
+    },
+    {
+      "id": "upd-ortho-upper-limb-1.1.8-1",
+      "type": "REVISED",
+      "title": "Orthopedics: Upper Limb & Nerve Injuries (1 Qs)",
+      "date": "2026-12-18",
+      "version": "v1.1.8",
+      "bankId": "ortho-upper-limb"
+    },
+    {
+      "id": "upd-rad-cxr-essentials-1.1.4-1",
+      "type": "REVISED",
+      "title": "Radiology: Chest X-Ray Spotters (1 Qs)",
+      "date": "2026-12-17",
+      "version": "v1.1.4",
+      "bankId": "rad-cxr-essentials"
+    },
+    {
+      "id": "upd-oph-red-eye-1.1.3-1",
+      "type": "REVISED",
+      "title": "Ophthalmology: Differential of Acute Red Eye (1 Qs)",
+      "date": "2026-12-16",
+      "version": "v1.1.3",
+      "bankId": "oph-red-eye"
+    }
+  ]
+}
